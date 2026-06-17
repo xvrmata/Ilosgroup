@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es"><head><script src="/_sdk/telemetry_sdk.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IlosGroup Advisoring &amp; Tech</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:wght@700;900&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <style>
+    body { font-family: 'DM Sans', sans-serif; }
+    .font-heading { font-family: 'Fraunces', serif; }
+  </style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/resizing_sdk.js" type="text/javascript"></script>
+ </head>
+ <body data-template-id="__page-root" class="w-full min-h-screen" style="background: rgb(15, 23, 42);"><!-- Hero -->
+  <header class="relative w-full" style="min-height: calc(70 * min(var(--vh, 1vh), 1vh));"><img data-template-id="hero-image" class="canva-image absolute inset-0 w-full h-full object-cover" loading="lazy" src="canva://MAHMg4lfpVQ/1" alt="Modern server rack with blue lighting in a secure data center environment.">
+   <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80"></div>
+   <div class="relative z-10 flex flex-col items-center justify-center text-center px-6 py-20" style="min-height: calc(70 * min(var(--vh, 1vh), 1vh));">
+    <h1 data-template-id="hero-title" class="canva-text font-heading text-white" style="color: rgb(255, 255, 255); font-weight: 900; font-style: normal; font-size: 32px;">IlosGroup Advisoring &amp; Tech</h1>
+    <p data-template-id="hero-subtitle" class="canva-text mt-4 max-w-2xl text-lg" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Soluciones integrales en tecnología y seguridad electrónica para tu negocio</p>
+   </div>
+  </header>
+  <main class="w-full"><!-- About Us -->
+   <section class="w-full py-16 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center"><img data-template-id="about-image" class="canva-image w-full h-80 object-cover rounded-2xl shadow-lg" loading="lazy" src="https://images.pexels.com/photos/7792836/pexels-photo-7792836.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Diverse team collaborating in a modern office with laptops and documents.">
+     <div>
+      <h2 data-template-id="about-title" class="canva-text font-heading" style="color: rgb(226, 232, 240); font-weight: 700; font-style: normal; font-size: 24px;">Quiénes Somos</h2>
+      <p data-template-id="about-text" class="canva-text mt-4 leading-relaxed" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">IlosGroup Advisoring &amp; Tech es una empresa dominicana especializada en soluciones tecnológicas y de seguridad electrónica. Con años de experiencia en el mercado, ofrecemos servicios integrales que combinan infraestructura IT, videovigilancia y control de acceso.</p>
+      <p data-template-id="about-text-2" class="canva-text mt-4 leading-relaxed" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Nuestro equipo de profesionales certificados se dedica a brindar soluciones personalizadas que se adaptan a las necesidades específicas de cada cliente, garantizando calidad, eficiencia y soporte continuo.</p>
+     </div>
+    </div>
+   </section><!-- IT Services -->
+   <section data-template-id="it-section" class="canva-section w-full py-16 px-6" style="background: rgb(30, 41, 59);">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+     <div>
+      <h2 data-template-id="it-title" class="canva-text font-heading" style="color: rgb(226, 232, 240); font-weight: 700; font-style: normal; font-size: 24px;">Sistemas Informáticos (IT)</h2>
+      <ul class="mt-6 space-y-4">
+       <li class="flex items-start gap-3"><i data-lucide="monitor" class="w-5 h-5 mt-0.5 text-cyan-500 shrink-0"></i>
+        <div>
+         <div data-template-id="it-s1" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Mantenimiento de equipos</div>
+         <div data-template-id="it-s1-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Mantenimiento preventivo de hardware y componentes</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="wrench" class="w-5 h-5 mt-0.5 text-cyan-500 shrink-0"></i>
+        <div>
+         <div data-template-id="it-s2" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Reparación de software</div>
+         <div data-template-id="it-s2-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Diagnóstico y resolución de problemas de software</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="wifi" class="w-5 h-5 mt-0.5 text-cyan-500 shrink-0"></i>
+        <div>
+         <div data-template-id="it-s3" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Redes y conectividad</div>
+         <div data-template-id="it-s3-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Instalación y configuración de redes empresariales</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="headphones" class="w-5 h-5 mt-0.5 text-cyan-500 shrink-0"></i>
+        <div>
+         <div data-template-id="it-s4" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Soporte técnico remoto/presencial</div>
+         <div data-template-id="it-s4-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Asistencia técnica 24/7 para tus necesidades</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="database" class="w-5 h-5 mt-0.5 text-cyan-500 shrink-0"></i>
+        <div>
+         <div data-template-id="it-s5" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Backups y recuperación de datos</div>
+         <div data-template-id="it-s5-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Soluciones completas de respaldo y recuperación de datos</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="server" class="w-5 h-5 mt-0.5 text-cyan-500 shrink-0"></i>
+        <div>
+         <div data-template-id="it-s6" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Virtualización y servidores pequeños</div>
+         <div data-template-id="it-s6-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Soluciones de servidor virtual y administración eficiente</div>
+        </div></li>
+      </ul>
+     </div><img data-template-id="it-image" class="canva-image w-full h-72 object-cover rounded-2xl shadow-lg" loading="lazy" src="https://images.pexels.com/photos/7639374/pexels-photo-7639374.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Close-up image of hands repairing a laptop circuit board">
+    </div>
+   </section><!-- CCTV Services -->
+   <section class="w-full py-16 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center"><img data-template-id="cctv-image" class="canva-image w-full h-72 object-cover rounded-2xl shadow-lg" loading="lazy" src="https://images.pexels.com/photos/11384993/pexels-photo-11384993.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Close-up view of CCTV cameras mounted on a building wall in a city street.">
+     <div>
+      <h2 data-template-id="cctv-title" class="canva-text font-heading" style="color: rgb(226, 232, 240); font-weight: 700; font-style: normal; font-size: 24px;">CCTV y Seguridad Electrónica</h2>
+      <ul class="mt-6 space-y-4">
+       <li class="flex items-start gap-3"><i data-lucide="layout" class="w-5 h-5 mt-0.5 text-amber-500 shrink-0"></i>
+        <div>
+         <div data-template-id="cctv-s1" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Diseño de sistema de videovigilancia</div>
+         <div data-template-id="cctv-s1-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Planificación y diseño personalizado de sistemas</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="camera" class="w-5 h-5 mt-0.5 text-amber-500 shrink-0"></i>
+        <div>
+         <div data-template-id="cctv-s2" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Instalación de cámaras</div>
+         <div data-template-id="cctv-s2-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Instalación profesional de cámaras de vigilancia</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="hard-drive" class="w-5 h-5 mt-0.5 text-amber-500 shrink-0"></i>
+        <div>
+         <div data-template-id="cctv-s3" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Configuración de grabadores</div>
+         <div data-template-id="cctv-s3-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Instalación y configuración de sistemas de grabación</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="refresh-cw" class="w-5 h-5 mt-0.5 text-amber-500 shrink-0"></i>
+        <div>
+         <div data-template-id="cctv-s4" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Sistemas híbridos y migración</div>
+         <div data-template-id="cctv-s4-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Migración de sistemas analógicos a digitales</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="settings" class="w-5 h-5 mt-0.5 text-amber-500 shrink-0"></i>
+        <div>
+         <div data-template-id="cctv-s5" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Mantenimiento de CCTV</div>
+         <div data-template-id="cctv-s5-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Mantenimiento preventivo y correctivo de sistemas</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="globe" class="w-5 h-5 mt-0.5 text-amber-500 shrink-0"></i>
+        <div>
+         <div data-template-id="cctv-s6" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Acceso remoto a cámaras</div>
+         <div data-template-id="cctv-s6-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Visualización remota de cámaras desde cualquier lugar</div>
+        </div></li>
+      </ul>
+     </div>
+    </div>
+   </section><!-- Networking & Structured Cabling -->
+   <section data-template-id="net-section" class="canva-section w-full py-16 px-6" style="background: rgb(30, 41, 59);">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+     <div>
+      <h2 data-template-id="net-title" class="canva-text font-heading" style="color: rgb(226, 232, 240); font-weight: 700; font-style: normal; font-size: 24px;">Redes Informáticas y Cableado Estructurado</h2>
+      <ul class="mt-6 space-y-4">
+       <li class="flex items-start gap-3"><i data-lucide="network" class="w-5 h-5 mt-0.5 text-emerald-500 shrink-0"></i>
+        <div>
+         <div data-template-id="net-s1" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Diseño de redes LAN/WAN</div>
+         <div data-template-id="net-s1-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Planificación y diseño de topologías de red adaptadas a cada necesidad</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="cable" class="w-5 h-5 mt-0.5 text-emerald-500 shrink-0"></i>
+        <div>
+         <div data-template-id="net-s2" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Cableado estructurado</div>
+         <div data-template-id="net-s2-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Instalación certificada de cableado Cat5e, Cat6 y fibra óptica</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="git-branch" class="w-5 h-5 mt-0.5 text-emerald-500 shrink-0"></i>
+        <div>
+         <div data-template-id="net-s3" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Switching y VLANs</div>
+         <div data-template-id="net-s3-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Configuración de switches gestionables, VLANs y segmentación de red</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="arrow-right-left" class="w-5 h-5 mt-0.5 text-emerald-500 shrink-0"></i>
+        <div>
+         <div data-template-id="net-s4" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Ruteo y conectividad WAN</div>
+         <div data-template-id="net-s4-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Configuración de routers, protocolos de enrutamiento y enlaces WAN</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="shield" class="w-5 h-5 mt-0.5 text-emerald-500 shrink-0"></i>
+        <div>
+         <div data-template-id="net-s5" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Seguridad de red y firewalls</div>
+         <div data-template-id="net-s5-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Implementación de firewalls, ACLs y políticas de seguridad perimetral</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="zap" class="w-5 h-5 mt-0.5 text-emerald-500 shrink-0"></i>
+        <div>
+         <div data-template-id="net-s6" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Redes inalámbricas empresariales</div>
+         <div data-template-id="net-s6-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Diseño e instalación de redes Wi-Fi de alta densidad con APs gestionados</div>
+        </div></li>
+      </ul>
+     </div><img data-template-id="net-image" class="canva-image w-full h-72 object-cover rounded-2xl shadow-lg" loading="lazy" src="https://images.pexels.com/photos/5073493/pexels-photo-5073493.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Numerous wires and cables mounted into server patch panel in modern data center">
+    </div>
+   </section><!-- Electronic Locks -->
+   <section class="w-full py-16 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center"><img data-template-id="locks-image" class="canva-image w-full h-72 object-cover rounded-2xl shadow-lg" loading="lazy" src="https://images.pexels.com/photos/7522609/pexels-photo-7522609.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A hand using fingerprint access on a digital security door lock, enhancing safety.">
+     <div>
+      <h2 data-template-id="locks-title" class="canva-text font-heading" style="color: rgb(226, 232, 240); font-weight: 700; font-style: normal; font-size: 24px;">Cerraduras Electrónicas (Hoteles y Residenciales)</h2>
+      <ul class="mt-6 space-y-4">
+       <li class="flex items-start gap-3"><i data-lucide="key" class="w-5 h-5 mt-0.5 text-purple-500 shrink-0"></i>
+        <div>
+         <div data-template-id="locks-s1" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Instalación de cerraduras inteligentes</div>
+         <div data-template-id="locks-s1-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Instalación profesional de cerraduras electrónicas de alta calidad</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="settings" class="w-5 h-5 mt-0.5 text-purple-500 shrink-0"></i>
+        <div>
+         <div data-template-id="locks-s2" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Configuración de sistemas de acceso</div>
+         <div data-template-id="locks-s2-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Programación de códigos, tarjetas RFID y control remoto</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="smartphone" class="w-5 h-5 mt-0.5 text-purple-500 shrink-0"></i>
+        <div>
+         <div data-template-id="locks-s3" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Acceso móvil y aplicaciones</div>
+         <div data-template-id="locks-s3-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Desbloqueo por smartphone y gestión centralizada</div>
+        </div></li>
+       <li class="flex items-start gap-3"><i data-lucide="wrench" class="w-5 h-5 mt-0.5 text-purple-500 shrink-0"></i>
+        <div>
+         <div data-template-id="locks-s4" class="canva-text font-semibold" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Mantenimiento y soporte</div>
+         <div data-template-id="locks-s4-desc" class="canva-text text-sm mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Mantenimiento preventivo y soporte técnico 24/7</div>
+        </div></li>
+      </ul>
+     </div>
+    </div>
+   </section><!-- Brands & Clients -->
+   <section data-template-id="brands-section" class="canva-section w-full py-16 px-6" style="background: rgb(30, 41, 59);">
+    <div class="max-w-6xl mx-auto text-center">
+     <h2 data-template-id="brands-title" class="canva-text font-heading" style="color: rgb(226, 232, 240); font-weight: 700; font-style: normal; font-size: 24px;">Marcas y Clientes Satisfechos</h2>
+     <p data-template-id="brands-subtitle" class="canva-text mt-3" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Empresas que confían en nuestros servicios</p>
+     <div class="mt-10 grid grid-cols-2 md:grid-cols-4 gap-6">
+      <div data-template-id="client-1" class="canva-card flex items-center justify-center rounded-xl p-6 h-24" style="background: rgb(51, 65, 85);">
+       <span data-template-id="client-1-name" class="canva-text font-semibold text-lg" style="color: rgb(226, 232, 240); font-weight: 400; font-style: normal; font-size: 16px;">Hotel Caribe</span>
+      </div>
+      <div data-template-id="client-2" class="canva-card flex items-center justify-center rounded-xl p-6 h-24" style="background: rgb(51, 65, 85);">
+       <span data-template-id="client-2-name" class="canva-text font-semibold text-lg" style="color: rgb(226, 232, 240); font-weight: 400; font-style: normal; font-size: 16px;">Plaza Central</span>
+      </div>
+      <div data-template-id="client-3" class="canva-card flex items-center justify-center rounded-xl p-6 h-24" style="background: rgb(51, 65, 85);">
+       <span data-template-id="client-3-name" class="canva-text font-semibold text-lg" style="color: rgb(226, 232, 240); font-weight: 400; font-style: normal; font-size: 16px;">Grupo Medina</span>
+      </div>
+      <div data-template-id="client-4" class="canva-card flex items-center justify-center rounded-xl p-6 h-24" style="background: rgb(51, 65, 85);">
+       <span data-template-id="client-4-name" class="canva-text font-semibold text-lg" style="color: rgb(226, 232, 240); font-weight: 400; font-style: normal; font-size: 16px;">TechRD</span>
+      </div>
+      <div data-template-id="client-5" class="canva-card flex items-center justify-center rounded-xl p-6 h-24" style="background: rgb(51, 65, 85);">
+       <span data-template-id="client-5-name" class="canva-text font-semibold text-lg" style="color: rgb(226, 232, 240); font-weight: 400; font-style: normal; font-size: 16px;">Residencial Sol</span>
+      </div>
+      <div data-template-id="client-6" class="canva-card flex items-center justify-center rounded-xl p-6 h-24" style="background: rgb(51, 65, 85);">
+       <span data-template-id="client-6-name" class="canva-text font-semibold text-lg" style="color: rgb(226, 232, 240); font-weight: 400; font-style: normal; font-size: 16px;">Clínica Salud+</span>
+      </div>
+      <div data-template-id="client-7" class="canva-card flex items-center justify-center rounded-xl p-6 h-24" style="background: rgb(51, 65, 85);">
+       <span data-template-id="client-7-name" class="canva-text font-semibold text-lg" style="color: rgb(226, 232, 240); font-weight: 400; font-style: normal; font-size: 16px;">Almacenes RD</span>
+      </div>
+      <div data-template-id="client-8" class="canva-card flex items-center justify-center rounded-xl p-6 h-24" style="background: rgb(51, 65, 85);">
+       <span data-template-id="client-8-name" class="canva-text font-semibold text-lg" style="color: rgb(226, 232, 240); font-weight: 400; font-style: normal; font-size: 16px;">Constructora Vega</span>
+      </div>
+     </div>
+    </div>
+   </section><!-- Contact -->
+   <section class="w-full py-16 px-6">
+    <div class="max-w-6xl mx-auto">
+     <h2 data-template-id="contact-title" class="canva-text font-heading text-center" style="color: rgb(226, 232, 240); font-weight: 700; font-style: normal; font-size: 24px;">Contáctanos</h2>
+     <p data-template-id="contact-subtitle" class="canva-text text-center mt-3" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Estamos listos para ayudarte con tu próximo proyecto</p>
+     <div class="mt-10 grid md:grid-cols-2 gap-10">
+      <div class="space-y-6">
+       <div class="flex items-start gap-4">
+        <i data-lucide="phone" class="w-6 h-6 text-cyan-400 shrink-0 mt-1"></i>
+        <div>
+         <div data-template-id="contact-phone-label" class="canva-text font-semibold" style="color: rgb(226, 232, 240); font-weight: 400; font-style: normal; font-size: 16px;">Teléfono</div>
+         <div data-template-id="contact-phone" class="canva-text mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">+1 (809) 555-0123</div>
+        </div>
+       </div>
+       <div class="flex items-start gap-4">
+        <i data-lucide="mail" class="w-6 h-6 text-cyan-400 shrink-0 mt-1"></i>
+        <div>
+         <div data-template-id="contact-email-label" class="canva-text font-semibold" style="color: rgb(226, 232, 240); font-weight: 400; font-style: normal; font-size: 16px;">Email</div>
+         <div data-template-id="contact-email" class="canva-text mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">info@ilosgroup.com</div>
+        </div>
+       </div>
+       <div class="flex items-start gap-4">
+        <i data-lucide="map-pin" class="w-6 h-6 text-cyan-400 shrink-0 mt-1"></i>
+        <div>
+         <div data-template-id="contact-location-label" class="canva-text font-semibold" style="color: rgb(226, 232, 240); font-weight: 400; font-style: normal; font-size: 16px;">Ubicación</div>
+         <div data-template-id="contact-location" class="canva-text mt-1" style="color: rgb(148, 163, 184); font-weight: 400; font-style: normal; font-size: 16px;">Santo Domingo, República Dominicana</div>
+        </div>
+       </div>
+      </div>
+      <form id="contact-form" class="space-y-4">
+       <div>
+        <label data-template-id="form-name-label" class="canva-text block mb-1" for="form-name" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Nombre</label><input data-template-id="form-name-input" id="form-name" type="text" class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-600 text-white focus:outline-none focus:ring-2 focus:ring-cyan-500" placeholder="Tu nombre completo" style="font-weight: 400; font-style: normal; font-size: 16px;">
+       </div>
+       <div>
+        <label data-template-id="form-email-label" class="canva-text block mb-1" for="form-email" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Email</label><input data-template-id="form-email-input" id="form-email" type="email" class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-600 text-white focus:outline-none focus:ring-2 focus:ring-cyan-500" placeholder="tu@email.com" style="font-weight: 400; font-style: normal; font-size: 16px;">
+       </div>
+       <div>
+        <label data-template-id="form-service-label" class="canva-text block mb-1" for="form-service" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Servicio de interés</label> <select id="form-service" class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-600 text-white focus:outline-none focus:ring-2 focus:ring-cyan-500"> <option value="">Seleccionar servicio...</option> <option value="it">Sistemas Informáticos (IT)</option> <option value="cctv">CCTV y Seguridad Electrónica</option> <option value="redes">Redes y Cableado Estructurado</option> <option value="cerraduras">Cerraduras Electrónicas</option> </select>
+       </div>
+       <div>
+        <label data-template-id="form-message-label" class="canva-text block mb-1" for="form-message" style="color: rgb(203, 213, 225); font-weight: 400; font-style: normal; font-size: 16px;">Mensaje</label><textarea id="form-message" rows="4" class="w-full px-4 py-3 rounded-lg bg-slate-800 border border-slate-600 text-white focus:outline-none focus:ring-2 focus:ring-cyan-500"></textarea>
+       </div><button data-template-id="form-submit-btn" type="submit" class="canva-button px-6 py-3 rounded-lg font-semibold transition hover:opacity-90" style="background: rgb(8, 145, 178); color: rgb(255, 255, 255); font-weight: 600; font-style: normal; font-size: 16px;">Enviar Mensaje</button>
+       <p id="form-success" class="text-emerald-400 font-medium hidden mt-2">¡Mensaje enviado correctamente!</p>
+      </form>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer data-template-id="footer" class="canva-footer w-full py-10 px-6 text-center" style="background: rgb(2, 6, 23);">
+   <p data-template-id="footer-text" class="canva-text" style="color: rgb(100, 116, 139); font-weight: 400; font-style: normal; font-size: 16px;">© 2026 IlosGroup Advisoring &amp; Tech — Todos los derechos reservados</p>
+  </footer>
+  <script src="/_sdk/editing_sdk.js"></script>
+  <script>
+    lucide.createIcons();
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('form-success').classList.remove('hidden');
+      this.reset();
+      setTimeout(() => document.getElementById('form-success').classList.add('hidden'), 4000);
+    });
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a0d26b5836af57b4',t:'MTc4MTcwMzEzNi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+</body></html>
